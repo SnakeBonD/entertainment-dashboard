@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-11-26T21:44:51.273Z",
+  "lastUpdated": "2026-12-01T22:39:28.878Z",
   "items": [
     {
       "id": "epic-b8cc76ce7d6645f0a282b843a072cc78-2026-09-03",
@@ -1161,6 +1161,54 @@
       "verificationNote": "not_in_current_feed",
       "lastCheckedAt": "2026-11-26T21:44:50.521Z",
       "archivedAt": "2026-11-26T21:44:51.273Z",
+      "archiveReason": "expired"
+    },
+    {
+      "id": "arte-046965-000-A-2026-09-01",
+      "title": "Police Python 357",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/046965-000-A/police-python-357/",
+      "country": "FR",
+      "addedDate": "2026-09-01",
+      "availabilityStartDate": "2026-09-01T03:00:00Z",
+      "expiryDate": "2026-12-01T04:00:00Z",
+      "verified": false,
+      "verifiedAt": "2026-10-06T18:35:09.243Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "046965-000-A",
+      "description": "Signé Alain Corneau, un polar psychologique, avec Yves Montand, Simone Signoret, François Périer et Stefania Sandrelli.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/bsjmWV3GLxKPjSVYiCzBre/768x432?type=TEXT",
+      "durationLabel": "122 min",
+      "selectionLabel": "Les vidéos les plus vues sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-10-10T17:27:15.657Z",
+      "archivedAt": "2026-12-01T22:39:28.878Z",
+      "archiveReason": "expired"
+    },
+    {
+      "id": "arte-129843-000-A-2026-09-06",
+      "title": "Peter von Kant",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/129843-000-A/peter-von-kant/",
+      "country": "FR",
+      "addedDate": "2026-09-06",
+      "availabilityStartDate": "2026-09-06T03:00:00Z",
+      "expiryDate": "2026-12-01T04:00:00Z",
+      "verified": false,
+      "verifiedAt": "2026-09-08T15:07:30.207Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "129843-000-A",
+      "description": "Un cinéaste dominateur (Denis Ménochet) se laisse consumer d'amour pour un jeune inconnu. L'hommage d'Ozon à Fassbinder.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/UjMCvfKoBNksFkwbfwRcGJ/768x432?type=TEXT",
+      "durationLabel": "82 min",
+      "selectionLabel": "Les vidéos les plus vues sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-09-12T15:47:49.746Z",
+      "archivedAt": "2026-12-01T22:39:28.878Z",
       "archiveReason": "expired"
     }
   ]
