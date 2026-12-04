@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-03T15:16:16.498Z",
+  "lastUpdated": "2026-12-04T05:14:04.081Z",
   "items": [
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -873,25 +873,6 @@
       "selectionLabel": "Les programmes les plus vus sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-12-03T15:16:16.498Z"
-    },
-    {
-      "id": "epic-f0a333114190492c84a9decd2bb43875-2026-11-26",
-      "title": "Bread and Fred",
-      "type": "game",
-      "platform": "Epic Games Store",
-      "url": "https://store.epicgames.com/fr/p/bread-and-fred-1db362",
-      "country": "FR",
-      "addedDate": "2026-11-26",
-      "promotionStartDate": "2026-11-26T16:00:00.000Z",
-      "expiryDate": "2026-12-03T16:00:00.000Z",
-      "verified": true,
-      "verifiedAt": "2026-11-26T21:44:50.521Z",
-      "sourceUrl": "https://store.epicgames.com/fr/free-games",
-      "provider": "epic-games-store",
-      "externalId": "f0a333114190492c84a9decd2bb43875",
-      "description": "À récupérer gratuitement sur l’Epic Games Store avant la fin de l’offre.",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-      "originalPrice": "13,49 €"
     },
     {
       "id": "tv5mondeplus-documentaires-animaux-australie-l-ile-aux-kangourous",
