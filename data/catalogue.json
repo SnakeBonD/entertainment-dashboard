@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-04T05:14:04.081Z",
+  "lastUpdated": "2026-12-04T08:03:55.721Z",
   "items": [
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -873,6 +873,25 @@
       "selectionLabel": "Les programmes les plus vus sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-12-03T15:16:16.498Z"
+    },
+    {
+      "id": "epic-72bd05148adb4e2cacb8b2efaa4c0297-2026-12-03",
+      "title": "Strange Antiquities",
+      "type": "game",
+      "platform": "Epic Games Store",
+      "url": "https://store.epicgames.com/fr/p/strange-antiquities-e37660",
+      "country": "FR",
+      "addedDate": "2026-12-03",
+      "promotionStartDate": "2026-12-03T16:00:00.000Z",
+      "expiryDate": "2026-12-10T16:00:00.000Z",
+      "verified": true,
+      "verifiedAt": "2026-12-04T08:03:55.721Z",
+      "sourceUrl": "https://store.epicgames.com/fr/free-games",
+      "provider": "epic-games-store",
+      "externalId": "72bd05148adb4e2cacb8b2efaa4c0297",
+      "description": "À récupérer gratuitement sur l’Epic Games Store avant la fin de l’offre.",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+      "originalPrice": "16,19 €"
     },
     {
       "id": "tv5mondeplus-documentaires-animaux-australie-l-ile-aux-kangourous",
