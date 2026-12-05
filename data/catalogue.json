@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-04T13:29:07.717Z",
+  "lastUpdated": "2026-12-05T08:22:09.918Z",
   "items": [
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -34,7 +34,7 @@
       "addedDate": "2026-11-30",
       "availabilityStartDate": "2026-11-30T04:00:00Z",
       "expiryDate": "2026-12-30T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-02T11:16:18.489Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -42,7 +42,9 @@
       "description": "Roman Polanski signe un hommage au film noir devenu un classique du cinéma.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/k9gaEiWeehV8Yq6NtGMd73/768x432?type=TEXT",
       "durationLabel": "126 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-05T08:22:09.918Z"
     },
     {
       "id": "arte-025621-000-A-2026-09-25",
@@ -263,6 +265,26 @@
       "selectionLabel": "Les vidéos les plus vues sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-09-21T18:18:10.728Z"
+    },
+    {
+      "id": "arte-110324-000-A-2026-12-03",
+      "title": "Ça reste entre nous",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/110324-000-A/ca-reste-entre-nous/",
+      "country": "FR",
+      "addedDate": "2026-12-03",
+      "availabilityStartDate": "2026-12-03T04:00:00Z",
+      "expiryDate": "2027-01-03T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-05T08:22:09.918Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "110324-000-A",
+      "description": "À la mort de sa mère, un quadragénaire voit resurgir les souvenirs d'une enfance brisée par un drame.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/z5PVENfnxNdmMR6RN44YcU/768x432?type=TEXT",
+      "durationLabel": "90 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-112512-000-A-2026-11-21",
