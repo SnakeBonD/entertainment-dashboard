@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { isClaimableGame } from "./claimable-games.mjs";
 import { toGogCatalogueEntry } from "./gog-giveaways.mjs";
+import { toSteamCatalogueEntry } from "./steam-giveaways.mjs";
 import { withReviewedGog } from "./prepare-gog.mjs";
 
 const now = Date.parse("2026-12-06T12:00:00Z");
@@ -14,6 +15,13 @@ const gog = {
 assert.equal(isClaimableGame(gog, now), true);
 const reviewed = { ...gog, title: "Exemple", sourceUrl: "https://www.gog.com/pressroom/example/" };
 const record = { ...reviewed, verifiedAt: new Date(now).toISOString() };
+const steam = { ...record, provider: "steam", promotion: "free-to-keep", url: "https://store.steampowered.com/app/123/",
+  sourceUrl: "https://store.steampowered.com/news/app/123/view/456" };
+assert.equal(withReviewedGog({items: []}, [steam], now, toSteamCatalogueEntry).items[0].platform, "Steam");
+for (const change of [{promotion: "free-weekend"}, {kind: "dlc"}, {freeToPlay: true},
+  {sourceUrl: "https://store.steampowered.com/news/app/124/view/456"}]) {
+  assert.equal(toSteamCatalogueEntry({...steam, ...change}, now), null);
+}
 const catalogue = { items: [{ id: "existing" }] };
 assert.equal(withReviewedGog(catalogue, [record], now).items.length, 2);
 assert.deepEqual(withReviewedGog(catalogue, [record], Date.parse(record.endsAt)), catalogue);
