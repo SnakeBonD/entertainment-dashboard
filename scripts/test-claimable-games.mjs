@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { isClaimableGame } from "./claimable-games.mjs";
 import { toGogCatalogueEntry } from "./gog-giveaways.mjs";
 import { toSteamCatalogueEntry } from "./steam-giveaways.mjs";
+import { toLunaCatalogueEntry } from "./luna-giveaways.mjs";
 import { withReviewedGog } from "./prepare-gog.mjs";
 
 const now = Date.parse("2026-12-06T12:00:00Z");
@@ -15,6 +16,15 @@ const gog = {
 assert.equal(isClaimableGame(gog, now), true);
 const reviewed = { ...gog, title: "Exemple", sourceUrl: "https://www.gog.com/pressroom/example/" };
 const record = { ...reviewed, verifiedAt: new Date(now).toISOString() };
+const prime = { ...record, provider: "luna", url: "https://luna.amazon.fr/claims", delivery: "pc-download",
+  slug: "exemple", subscription: "prime", keptAfterSubscription: true,
+  sourceUrl: "https://www.amazongamestudios.com/fr-fr/news/articles/exemple",
+  retentionSourceUrl: "https://www.amazon.fr/aide-exemple" };
+assert.match(withReviewedGog({items: []}, [prime], now, toLunaCatalogueEntry).items[0].platform, /Prime requis/);
+for (const change of [{delivery: "cloud"}, {keptAfterSubscription: false}, {retentionSourceUrl: null},
+  {freeToPlay: true}, {kind: "demo"}, {url: "https://luna.amazon.fr/play"}]) {
+  assert.equal(toLunaCatalogueEntry({...prime, ...change}, now), null);
+}
 const steam = { ...record, provider: "steam", promotion: "free-to-keep", url: "https://store.steampowered.com/app/123/",
   sourceUrl: "https://store.steampowered.com/news/app/123/view/456" };
 assert.equal(withReviewedGog({items: []}, [steam], now, toSteamCatalogueEntry).items[0].platform, "Steam");

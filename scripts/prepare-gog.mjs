@@ -2,6 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { toGogCatalogueEntry } from "./gog-giveaways.mjs";
 import { toSteamCatalogueEntry } from "./steam-giveaways.mjs";
+import { toLunaCatalogueEntry } from "./luna-giveaways.mjs";
 
 // Operate only on the publication copy. Review timestamps never change on rebuild.
 export function withReviewedGog(catalogue, reviews, now = Date.now(), convert = toGogCatalogueEntry) {
@@ -23,6 +24,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const json = async file => JSON.parse(await readFile(file, "utf8"));
   const now = Date.now();
   const gog = withReviewedGog(await json(publication), await json(reviews), now);
-  const result = withReviewedGog(gog, await json(new URL("../data/reviewed-steam.json", import.meta.url)), now, toSteamCatalogueEntry);
+  const steam = withReviewedGog(gog, await json(new URL("../data/reviewed-steam.json", import.meta.url)), now, toSteamCatalogueEntry);
+  const result = withReviewedGog(steam, await json(new URL("../data/reviewed-luna.json", import.meta.url)), now, toLunaCatalogueEntry);
   await writeFile(publication, JSON.stringify(result, null, 2) + "\n");
 }
