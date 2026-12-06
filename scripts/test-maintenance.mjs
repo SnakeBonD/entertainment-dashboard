@@ -7,6 +7,7 @@ const checks = [
   "scripts/validate.mjs",
   "scripts/test-availability.mjs",
   "scripts/test-epic-games.mjs",
+  "scripts/test-claimable-games.mjs",
   "scripts/test-arte.mjs",
   "scripts/test-radio-france.mjs",
   "scripts/test-tv5monde.mjs",
