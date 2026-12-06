@@ -351,14 +351,15 @@ n’est créée. Une sélection incomplète ou un flux invalide interrompt la t�
 
 ## Fraîcheur des sources
 
-`data/source-status.json` conserve, pour ARTE, Epic Games Store et Radio France, la date du dernier
-contrôle réussi, le nombre d’éléments confirmés, la fréquence prévue et le délai à partir duquel la
-source doit être surveillée. Le dashboard affiche la date exacte du dernier contrôle et transforme ces
+`data/source-status.json` conserve, pour ARTE, Epic Games Store, Radio France et TV5MONDE+, la date du
+dernier contrôle réussi, le nombre d’éléments confirmés, la fréquence prévue et le délai à partir duquel
+la source doit être surveillée. Le dashboard affiche la date exacte du dernier contrôle et transforme ces
 données en trois états simples : **À jour**, **À surveiller** ou **En attente**.
 
 Chaque import réussi vérifie ce suivi même lorsque la sélection elle-même n’a pas changé. Pour éviter
 un commit et un déploiement à chaque contrôle identique, la date publiée est actualisée au maximum
-une fois par jour pour ARTE et une fois toutes les douze heures pour Epic Games Store et Radio France ;
+une fois par jour pour ARTE et TV5MONDE+, et une fois toutes les douze heures pour Epic Games Store et
+Radio France ;
 un changement réel de contenu ou de compteur est publié immédiatement. Si une source ne répond plus,
 aucun contenu validé n’est supprimé : la date du dernier succès publié vieillit et l’interface signale
 automatiquement le retard.
@@ -427,6 +428,7 @@ déploiement : la publication normale de `main` suffit.
 - **v0.6** — automatisation des sélections ARTE, contrôle géographique et dates de disponibilité ;
 - **v0.7** — podcasts Radio France automatisés depuis deux flux officiels ;
 - **v0.8** — PWA installable, mode hors ligne maîtrisé et mise à jour réseau prioritaire ;
+- **v0.9** — sélection TV5MONDE+ automatisée depuis le sitemap officiel français ;
 - **v1.0** — version stable, installation guidée, diagnostic PWA et métadonnées publiques.
 - **v1.1** — accessibilité clavier, gestion du focus et optimisation des recherches et médias.
 - **v1.2** — état des sources, suivi du dernier contrôle réussi et détection des retards.
