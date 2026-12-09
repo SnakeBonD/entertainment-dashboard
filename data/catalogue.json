@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-08T23:45:06.292Z",
+  "lastUpdated": "2026-12-09T11:56:34.899Z",
   "items": [
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -560,7 +560,7 @@
       "addedDate": "2026-11-30",
       "availabilityStartDate": "2026-11-30T04:00:00Z",
       "expiryDate": "2027-05-29T03:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-08T23:45:06.292Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -568,7 +568,9 @@
       "description": "La parole des travailleuses et travailleurs du sexe reste un angle mort des discussions post-Me Too.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/SyyBUMwG7Kq87skMmAorqf/768x432?type=TEXT",
       "durationLabel": "55 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-09T11:56:34.899Z"
     },
     {
       "id": "arte-124030-000-A-2026-11-28",
@@ -712,17 +714,15 @@
       "addedDate": "2026-11-23",
       "availabilityStartDate": "2026-11-23T04:00:00Z",
       "expiryDate": "2027-01-28T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-11-27T21:36:20.603Z",
+      "verified": true,
+      "verifiedAt": "2026-12-09T11:56:34.899Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
       "externalId": "127960-000-A",
       "description": "Cinq animaux, une mission : survivre dans le nouveau monde à bord d'un voilier. Ces amis hors du commun n'y parviendront qu'en unissant leurs forces.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/X8gyzpfsFWMzuZbWUGikfM/768x432?type=TEXT",
       "durationLabel": "82 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-12-08T23:45:06.292Z"
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-128668-000-A-2026-11-16",
