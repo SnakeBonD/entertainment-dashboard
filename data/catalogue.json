@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-09T11:56:34.899Z",
+  "lastUpdated": "2026-12-09T17:55:42.235Z",
   "items": [
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -1014,7 +1014,7 @@
       "country": "FR",
       "addedDate": "2024-01-01",
       "expiryDate": null,
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-11-28T00:32:39.000Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
@@ -1022,7 +1022,9 @@
       "description": "Située à 13 kilomètres au large de la côte sud de l'Australie, Kangaroo Island est un sanctuaire pour la faune sauvage du continent. Avec ses 150 km de long et 50 km de large, l'île accueille environ 4 000 habitants humains... et vingt fois plus de kangourous et de wallabys.",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/107560762_74079A/posters/b23a3dea7ce47b77e7532a33c31a3fa6/b23a3dea7ce47b77e7532a33c31a3fa6.jpg",
       "durationLabel": "30 min",
-      "selectionLabel": "Sélection officielle TV5MONDE+"
+      "selectionLabel": "Sélection officielle TV5MONDE+",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-09T17:55:42.235Z"
     },
     {
       "id": "tv5mondeplus-documentaires-animaux-betes-de-film",
@@ -1052,7 +1054,7 @@
       "country": "FR",
       "addedDate": "2026-12-03",
       "expiryDate": null,
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-05T13:21:04.304Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
@@ -1060,7 +1062,9 @@
       "description": "La vétérinaire Claudia Gilbert sillonne le monde pour aller à la rencontre de ceux qui ont une connexion exceptionnelle avec des animaux sauvages. Rencontres.",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/107249153_74079A/posters/c4ca4549a1b38cead88ebde1e5b80b45/c4ca4549a1b38cead88ebde1e5b80b45.jpg",
       "durationLabel": null,
-      "selectionLabel": "Sélection officielle TV5MONDE+"
+      "selectionLabel": "Sélection officielle TV5MONDE+",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-09T17:55:42.235Z"
     },
     {
       "id": "tv5mondeplus-documentaires-animaux-frontiere-verte",
@@ -1147,7 +1151,7 @@
       "country": "FR",
       "addedDate": "2021-01-01",
       "expiryDate": null,
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-11-28T00:32:39.000Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
@@ -1155,7 +1159,9 @@
       "description": "Mars 2020, à Saint-Germain-des-Prés. Dans le contexte du premier confinement, Arnaud, scénariste quinquagénaire et père séparé, profite de cette parenthèse pour se rapprocher de ses enfants, ébaucher une histoire d'amour et se souvenir...",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/107455892_74079A/posters/31f4dc61ae320cf43d1d330830c3669a/31f4dc61ae320cf43d1d330830c3669a.jpg",
       "durationLabel": "1 h 09",
-      "selectionLabel": "Sélection officielle TV5MONDE+"
+      "selectionLabel": "Sélection officielle TV5MONDE+",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-09T17:55:42.235Z"
     },
     {
       "id": "tv5mondeplus-series-comedie-dramatique-a-livre-ouvert",
@@ -1185,7 +1191,7 @@
       "country": "FR",
       "addedDate": "2026-12-03",
       "expiryDate": null,
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-05T13:21:04.304Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
@@ -1193,7 +1199,9 @@
       "description": "À Bissauville, la capitale du Zamboland, le système judiciaire se veut exemplaire. Intransigeante, la juge Savhera s'attèle à faire scrupuleusement appliquer la loi. Et face à une salle d'audience surchauffée, elle peut compter sur l'officier Wanderma pour faire respecter l'ordr…",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/106718612_74079A/posters/2276b2d53d4323ddfcb288dd734e00c5/2276b2d53d4323ddfcb288dd734e00c5.jpg",
       "durationLabel": null,
-      "selectionLabel": "Sélection officielle TV5MONDE+"
+      "selectionLabel": "Sélection officielle TV5MONDE+",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-09T17:55:42.235Z"
     },
     {
       "id": "tv5mondeplus-series-comedie-dramatique-boomerang-1",
@@ -1204,7 +1212,7 @@
       "country": "FR",
       "addedDate": "2026-12-03",
       "expiryDate": null,
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-05T13:21:04.304Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
@@ -1212,7 +1220,9 @@
       "description": "Les aventures et mésaventures d'un couple de trentenaires, Karine et Patrick, après la faillite de leur restaurant.",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/106718821_74079A/posters/f0fd3cb4d8d6887a6ce6beedcf8461ec/f0fd3cb4d8d6887a6ce6beedcf8461ec.jpg",
       "durationLabel": null,
-      "selectionLabel": "Sélection officielle TV5MONDE+"
+      "selectionLabel": "Sélection officielle TV5MONDE+",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-09T17:55:42.235Z"
     },
     {
       "id": "tv5mondeplus-series-comedie-dramatique-c-est-arrive-pres-d-ici",
@@ -1223,7 +1233,7 @@
       "country": "FR",
       "addedDate": "2026-12-03",
       "expiryDate": null,
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-05T13:21:04.304Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
@@ -1231,7 +1241,9 @@
       "description": "Incroyables mais vraies ! Histoires de familles brisées, d'amours impossibles, de vengeances ou d'escroqueries... chaque épisode livre une reconstitution de faits réels, adaptée aux règles de la fiction. Des récits intimes, poignants, parfois dérangeant",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/106997589_74079A/posters/b8d5709c8fc3a272093be69f7d79a898/b8d5709c8fc3a272093be69f7d79a898.jpg",
       "durationLabel": null,
-      "selectionLabel": "Sélection officielle TV5MONDE+"
+      "selectionLabel": "Sélection officielle TV5MONDE+",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-09T17:55:42.235Z"
     }
   ]
 }
