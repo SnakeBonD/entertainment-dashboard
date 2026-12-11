@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-10T19:43:13.522Z",
+  "lastUpdated": "2026-12-11T06:06:47.543Z",
   "items": [
     {
       "id": "epic-b8cc76ce7d6645f0a282b843a072cc78-2026-09-03",
@@ -1275,6 +1275,30 @@
       "imageUrl": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
       "originalPrice": "16,19 €",
       "archivedAt": "2026-12-10T19:43:13.522Z",
+      "archiveReason": "expired"
+    },
+    {
+      "id": "arte-116006-000-A-2026-09-05",
+      "title": "Pompéi : la villa de Poppée et Néron",
+      "type": "documentary",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/116006-000-A/pompei-la-villa-de-poppee-et-neron/",
+      "country": "FR",
+      "addedDate": "2026-09-05",
+      "availabilityStartDate": "2026-09-05T03:00:00Z",
+      "expiryDate": "2026-12-11T04:00:00Z",
+      "verified": false,
+      "verifiedAt": "2026-09-13T16:36:12.105Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "116006-000-A",
+      "description": "Enquête archéologique dans la plus somptueuse des demeures de Pompéi, la Villa Oplontis.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/j9R2NbgKY6Aq5jpCfRqBtP/768x432?type=TEXT",
+      "durationLabel": "91 min",
+      "selectionLabel": "Les vidéos les plus vues sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-09-16T17:15:32.239Z",
+      "archivedAt": "2026-12-11T06:06:47.543Z",
       "archiveReason": "expired"
     }
   ]

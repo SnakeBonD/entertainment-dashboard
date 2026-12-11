@@ -6,8 +6,8 @@
       "name": "ARTE",
       "scheduleLabel": "Toutes les 12 heures",
       "warningAfterHours": 30,
-      "lastSuccessfulCheck": "2026-12-09T11:56:34.899Z",
-      "itemCount": 3
+      "lastSuccessfulCheck": "2026-12-11T06:06:45.999Z",
+      "itemCount": 4
     },
     {
       "provider": "epic-games-store",
