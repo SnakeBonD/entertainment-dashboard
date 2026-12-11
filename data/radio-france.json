@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-10T23:00:09.409Z",
+  "lastUpdated": "2026-12-11T15:19:25.930Z",
   "items": [
+    {
+      "id": "radio-france-a2c8ef87-4f48-4a24-a10f-3d41bb72ba02",
+      "title": "Esclaves modernes",
+      "podcastTitle": "Les pieds sur terre",
+      "station": "France Culture",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/esclaves-modernes-2610306",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/b19112ac-5aad-4339-aad0-1c7abb147363/18722-11.12.2026-ITEMA_24788841-2026C6612S0345-NET_MFC_B9BA76EC-7437-4CDD-9ACC-FB3B460104A1-25-25f3797047934510d9de001f4f58f7e3.m4a",
+      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
+      "publishedAt": "2026-12-11T12:30:00.000Z",
+      "durationLabel": "27 min",
+      "description": "Jean-Paul et Leda ont passé des années au service de familles aisées, mais leur emploi, avec le temps, s'est transformé en exploitation. Un jour ils parviennent à briser la spirale de l'exploitation grâce à l’aide d’une association, le Comité Contre l’Esclavage Moderne.",
+      "provider": "radio-france",
+      "verifiedAt": "2026-12-11T15:19:25.930Z",
+      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
+    },
     {
       "id": "radio-france-ca6d482a-82b1-41cd-8a3e-6c05fccb0725",
       "title": "Ma famille licenciée",
@@ -33,19 +48,19 @@
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
     },
     {
-      "id": "radio-france-e1a9f167-ea1f-4099-99f2-8880fc7e3323",
-      "title": "Les blessé·es du 17 octobre",
-      "podcastTitle": "Les pieds sur terre",
-      "station": "France Culture",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/les-blesse-e-s-du-17-octobre-9830347",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/95266411-e6a5-4112-a2e1-00c142bed544/27742-08.12.2026-ITEMA_24784217-2026C6612S0342-NET_MFC_D25C2242-8E56-4E1D-89CE-9701C22967FB-25-f7804a3c3072eff13d84f64abb4c4ce7.m4a",
-      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
-      "publishedAt": "2026-12-08T12:30:00.000Z",
-      "durationLabel": "29 min",
-      "description": "Ahmed, Laurie, Suzanne et Olive étaient dans la rue le 17 octobre dernier et ont été blessés gravement par des éclats de grenade. Hospitalisés et encore en convalescence plus d'un mois après, ils nous racontent leur parcours.",
+      "id": "radio-france-d16b21ea-6d7f-4c5e-927c-cfa216d7dfc2",
+      "title": "Playtime, le rêve brisé de Jacques Tati",
+      "podcastTitle": "Affaires sensibles",
+      "station": "France Inter",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/bfe36a6c-3e2d-48c0-abf4-daf5d6e9888b/20904-18.09.2025-ITEMA_24250802-2025F22805S0261-NET_MFI_868F08B8-01C0-4D32-BB9A-AB12A3123435-27-c2db0299f93413b70e69d58c2c9f1530.m4a",
+      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2023/04/7b50cf5f-f5bd-4dc4-8b1d-b08666768dcf/1400x1400_sc_affaires-sensibles.jpg",
+      "publishedAt": "2026-12-11T14:04:40.000Z",
+      "durationLabel": "49 min",
+      "description": "Aujourd’hui dans Affaires sensibles, l’histoire de Playtime, le film qui a ruiné Jacques Tati.",
       "provider": "radio-france",
-      "verifiedAt": "2026-12-08T18:42:22.049Z",
-      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
+      "verifiedAt": "2026-12-11T15:19:25.930Z",
+      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
     },
     {
       "id": "radio-france-3da41abf-c276-4e82-b50f-ae71c91c9b63",
@@ -73,21 +88,6 @@
       "publishedAt": "2026-12-10T14:04:50.000Z",
       "durationLabel": "36 min",
       "description": "équipe : Claire Teisseire, Rebecca Denantes, Franck Cognard, Valentine Chédebois, Stéphane Cosme, Hélène Bizieau, Frédéric Milano, François Audoin - invités : Isabelle Adjani Actrice et chanteuse française",
-      "provider": "radio-france",
-      "verifiedAt": "2026-12-10T23:00:09.409Z",
-      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
-    },
-    {
-      "id": "radio-france-c722a40d-cb1b-4016-8fce-ea7922caa7eb",
-      "title": "Isabelle Adjani face à la rumeur du sida - L'intégrale",
-      "podcastTitle": "Affaires sensibles",
-      "station": "France Inter",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles/affaires-sensibles-du-jeudi-12-novembre-2026-6260320",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/f439b8e6-055d-48cf-ad09-5ca197c07f9a/26774-12.11.2026-ITEMA_24749365-2026F22805S0316-NET_MFI_8ECDCAE2-9D20-449F-975B-EEA57B02BD9C-27-43c83437b711c189d72136a5ce80dc74.m4a",
-      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2023/04/7b50cf5f-f5bd-4dc4-8b1d-b08666768dcf/1400x1400_sc_affaires-sensibles.jpg",
-      "publishedAt": "2026-12-10T14:04:40.000Z",
-      "durationLabel": "54 min",
-      "description": "Aujourd’hui dans Affaires sensibles, Isabelle Adjani face la rumeur du sida",
       "provider": "radio-france",
       "verifiedAt": "2026-12-10T23:00:09.409Z",
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
