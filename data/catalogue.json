@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-11T06:06:47.543Z",
+  "lastUpdated": "2026-12-12T06:06:16.977Z",
   "items": [
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -121,9 +121,9 @@
       "country": "FR",
       "addedDate": "2026-12-09",
       "availabilityStartDate": "2026-12-09T20:00:00Z",
-      "expiryDate": "2027-03-09T20:00:00Z",
+      "expiryDate": "2027-03-09T19:58:55Z",
       "verified": true,
-      "verifiedAt": "2026-12-11T06:06:45.999Z",
+      "verifiedAt": "2026-12-12T06:06:16.977Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
       "externalId": "041958-000-A",
@@ -362,7 +362,7 @@
       "addedDate": "2026-12-09",
       "availabilityStartDate": "2026-12-09T04:00:00Z",
       "expiryDate": "2027-01-23T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-11T06:06:45.999Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -370,7 +370,9 @@
       "description": "En quatre tableaux, Agnieszka Holland expose \"le crime contre l'humanité\" perpétré contre des réfugiés à la frontière polonaise.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/p94BXDwu8nLXNcJmWsqkHH/768x432?type=TEXT",
       "durationLabel": "143 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-12T06:06:16.977Z"
     },
     {
       "id": "arte-117174-001-A-2026-09-01",
@@ -756,7 +758,7 @@
       "addedDate": "2026-12-11",
       "availabilityStartDate": "2026-12-11T04:00:00Z",
       "expiryDate": "2027-01-10T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-11T06:06:45.999Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -764,7 +766,9 @@
       "description": "Cinq animaux, une mission : survivre dans le nouveau monde à bord d'un voilier. Ces amis hors du commun n'y parviendront qu'en unissant leurs forces.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/PPQNTAyiMVWqEtKWso7jj6/768x432?type=TEXT",
       "durationLabel": "82 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-12T06:06:16.977Z"
     },
     {
       "id": "arte-128668-000-A-2026-11-16",
