@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T04:37:13.133Z",
+  "lastUpdated": "2026-12-14T14:25:27.570Z",
   "items": [
+    {
+      "id": "radio-france-3ecc5b85-67de-4529-9c97-4df9f6a742af",
+      "title": "Profession douanier",
+      "podcastTitle": "Les pieds sur terre",
+      "station": "France Culture",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/bc471bde-0196-49d1-850a-9533c5a115d2/10078-14.12.2026-ITEMA_24791988-2026C6612S0348-NET_MFC_C7815650-5E7A-4567-8F08-38633740AEB3-25-d7bea88cd2409502b3bb07c3c26743eb.m4a",
+      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
+      "publishedAt": "2026-12-14T12:30:00.000Z",
+      "durationLabel": "30 min",
+      "description": "Dans les aéroports, sur les routes ou près des frontières, les agents et agentes des douanes contrôlent inlassablement les flux de marchandises. De la \"mule\" au perroquet, entre stupéfiants, pillage archéologique et espèce protégée, trois histoires de la douane au quotidien.",
+      "provider": "radio-france",
+      "verifiedAt": "2026-12-14T14:25:27.570Z",
+      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
+    },
     {
       "id": "radio-france-278501a8-5961-42f9-9be2-3cfd8b9915c8",
       "title": "[BEST OF 🔥] La quête du père",
@@ -33,19 +48,34 @@
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
     },
     {
-      "id": "radio-france-a2c8ef87-4f48-4a24-a10f-3d41bb72ba02",
-      "title": "Esclaves modernes",
-      "podcastTitle": "Les pieds sur terre",
-      "station": "France Culture",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/esclaves-modernes-2610306",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/b19112ac-5aad-4339-aad0-1c7abb147363/18722-11.12.2026-ITEMA_24788841-2026C6612S0345-NET_MFC_70D5A56A-4427-4F5E-939A-55D2CD488E16-25-3bfb39c51109f769a8fd294b5620a8c0.m4a",
-      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
-      "publishedAt": "2026-12-11T12:30:00.000Z",
-      "durationLabel": "29 min",
-      "description": "Jean-Paul et Leda ont passé des années au service de familles aisées, mais leur emploi, avec le temps, s'est transformé en exploitation. Un jour ils parviennent à briser la spirale de l'exploitation grâce à l’aide d’une association, le Comité Contre l’Esclavage Moderne.",
+      "id": "radio-france-9c507971-3aeb-46a6-a2da-ef1da0b82176",
+      "title": "De Gaulle/Pompidou : le militaire et le professeur - Le récit",
+      "podcastTitle": "Affaires sensibles",
+      "station": "France Inter",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles/affaires-sensibles-le-recit-du-lundi-16-novembre-2026-3880844",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/f14456b4-f755-4d5b-843e-afffcaf08336/26774-16.11.2026-ITEMA_24754114-2026F22805S1320-NET_MFI_3E534158-6ACB-43F8-AD3A-61F9B6689D7B-27-ab1df18c8a4cd6aa2bf498d80b87eca0.m4a",
+      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2023/04/7b50cf5f-f5bd-4dc4-8b1d-b08666768dcf/1400x1400_sc_affaires-sensibles.jpg",
+      "publishedAt": "2026-12-14T14:04:50.000Z",
+      "durationLabel": "35 min",
+      "description": "équipe : Claire Teisseire, Rebecca Denantes, Franck Cognard, Valentine Chédebois, Stéphane Cosme, Hélène Bizieau, Frédéric Milano, François Audoin - invités : Arnaud Teyssier Historien et essayiste, président du conseil scientifique de la Fondation Charles de Gaulle, professeur…",
       "provider": "radio-france",
-      "verifiedAt": "2026-12-13T04:37:13.133Z",
-      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
+      "verifiedAt": "2026-12-14T14:25:27.570Z",
+      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
+    },
+    {
+      "id": "radio-france-7934925e-06a6-4f43-a009-e2ab21fc4b41",
+      "title": "De Gaulle/Pompidou : le militaire et le professeur - L'intégrale",
+      "podcastTitle": "Affaires sensibles",
+      "station": "France Inter",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles/affaires-sensibles-du-lundi-16-novembre-2026-9995705",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/603c13cb-7f11-4576-83d8-e1afbd91bb99/26774-16.11.2026-ITEMA_24754114-2026F22805S0320-NET_MFI_8B0647C4-EA1A-4E57-BE4C-174A98954630-27-e559dbee18235ccf17241c3ad9de8d74.m4a",
+      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2023/04/7b50cf5f-f5bd-4dc4-8b1d-b08666768dcf/1400x1400_sc_affaires-sensibles.jpg",
+      "publishedAt": "2026-12-14T14:04:40.000Z",
+      "durationLabel": "55 min",
+      "description": "Aujourd’hui dans Affaires Sensibles, l’histoire d’un couple politique hors norme : Charles de Gaulle et Georges Pompidou.",
+      "provider": "radio-france",
+      "verifiedAt": "2026-12-14T14:25:27.570Z",
+      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
     },
     {
       "id": "radio-france-ad96e782-c22d-4c6d-bcf4-21e5ba72a87b",
@@ -60,36 +90,6 @@
       "description": "Vous aimez \"Affaires sensibles\" ? Alors Fabrice Drouelle vous conseille l'écoute d'\"Enquêtes sensibles\", la nouvelle collection de podcasts de France Inter sur des grandes enquêtes criminelles qui se sont étirées sur des années, parfois des décennies, avant d'être résolues.",
       "provider": "radio-france",
       "verifiedAt": "2026-12-13T04:37:13.133Z",
-      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
-    },
-    {
-      "id": "radio-france-5ab3e70f-015e-4422-a88d-f9fb753684bb",
-      "title": "[À découvrir 🔎] La petite inconnue de l’A10 · Épisode 1/7",
-      "podcastTitle": "Affaires sensibles",
-      "station": "France Inter",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/97377bf5-4e29-4988-959a-4286a8d3d73b/28827-22.10.2026-ITEMA_24721517-2026F56068E0001-NET_MFI_093FADC3-7DA1-400A-BE54-815FB31359C6-27-94a8de971ff1f9a846a2b8f1e5ad5cb0.m4a",
-      "imageUrl": "https://www.radiofrance.fr/s3/rf-cruiser-embed-production/2026/10/bdd7e239-da80-4a67-963d-ade4cd4320e9/1400x1400_sc_fi-ladisparuea10-3000x3000.jpg",
-      "publishedAt": "2026-12-12T10:59:03.000Z",
-      "durationLabel": "23 min",
-      "description": "Enquêtes sensibles - En août 1987, le corps d’une petite fille est découvert au bord de l’autoroute Aquitaine. On ne sait rien d’elle. Ce jour-là débute l’affaire de “la petite inconnue de l’A10\". L’enquête va durer 31 ans. Écoutez la suite de la série sur l’appli Radio France.",
-      "provider": "radio-france",
-      "verifiedAt": "2026-12-13T04:37:13.133Z",
-      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
-    },
-    {
-      "id": "radio-france-d16b21ea-6d7f-4c5e-927c-cfa216d7dfc2",
-      "title": "Playtime, le rêve brisé de Jacques Tati",
-      "podcastTitle": "Affaires sensibles",
-      "station": "France Inter",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/bfe36a6c-3e2d-48c0-abf4-daf5d6e9888b/20904-18.09.2025-ITEMA_24250802-2025F22805S0261-NET_MFI_868F08B8-01C0-4D32-BB9A-AB12A3123435-27-c2db0299f93413b70e69d58c2c9f1530.m4a",
-      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2023/04/7b50cf5f-f5bd-4dc4-8b1d-b08666768dcf/1400x1400_sc_affaires-sensibles.jpg",
-      "publishedAt": "2026-12-11T14:04:40.000Z",
-      "durationLabel": "49 min",
-      "description": "Aujourd’hui dans Affaires sensibles, l’histoire de Playtime, le film qui a ruiné Jacques Tati.",
-      "provider": "radio-france",
-      "verifiedAt": "2026-12-11T15:19:25.930Z",
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
     }
   ]
