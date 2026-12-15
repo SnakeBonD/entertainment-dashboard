@@ -64,6 +64,14 @@
     const status = getStatus(item, now);
     const days = daysUntil(item.expiryDate, now);
     if (status === "permanent") return "Pas de date de fin annoncée";
+    if (item.type === "game" && timestamp(item.expiryDate) !== null &&
+        ["epic-games-store", "steam", "gog", "luna"].includes(item.provider)) {
+      const time = new Intl.DateTimeFormat("fr-FR", {
+        hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris",
+      }).format(new Date(item.expiryDate));
+      const label = status === "expired" ? "Offre terminée le" : "À récupérer avant le";
+      return `${label} ${formatDate(item.expiryDate)} à ${time} (heure de Paris)`;
+    }
     if (status === "expired") return `Expiré le ${formatDate(item.expiryDate)}`;
     if (status === "expiring_today") return "Expire dans moins de 24 h";
     if (status === "expiring_soon") {
