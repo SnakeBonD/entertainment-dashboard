@@ -1,10 +1,22 @@
 import path from "node:path";
+import { strictEqual } from "node:assert";
 import { fileURLToPath } from "node:url";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 await import(path.join(projectRoot, "js/availability.js"));
 
 const availability = globalThis.SnakeBonDAvailability;
+for (const provider of ["steam", "gog", "luna", "epic-games-store"]) {
+  for (const [expiryDate, local] of [
+    ["2026-12-15T16:00:00Z", "15 décembre 2026 à 17:00"],
+    ["2026-07-14T22:30:00Z", "15 juillet 2026 à 00:30"],
+  ]) {
+    const game = { type: "game", provider, expiryDate };
+    const end = Date.parse(expiryDate);
+    strictEqual(availability.formatExpiry(game, new Date(end - 1)), `À récupérer avant le ${local} (heure de Paris)`);
+    strictEqual(availability.formatExpiry(game, new Date(end)), `Offre terminée le ${local} (heure de Paris)`);
+  }
+}
 const now = new Date("2026-09-07T10:00:00Z");
 const items = [
   {
