@@ -1,7 +1,27 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-14T20:54:12.622Z",
+  "lastUpdated": "2026-12-15T10:17:29.814Z",
   "items": [
+    {
+      "id": "arte-009345-000-A-2026-12-14",
+      "title": "L'honneur perdu de Katharina Blum",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/009345-000-A/l-honneur-perdu-de-katharina-blum/",
+      "country": "FR",
+      "addedDate": "2026-12-14",
+      "availabilityStartDate": "2026-12-14T04:00:00Z",
+      "expiryDate": "2027-01-13T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-15T10:17:29.814Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "009345-000-A",
+      "description": "Volker Schlöndorff et Margarethe von Trotta signent un film politique percutant, adapté du roman de Heinrich Böll.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/awmyfUMK3Pzw3UgnFJwVL3/768x432?type=TEXT",
+      "durationLabel": "102 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
+    },
     {
       "id": "arte-022305-000-A-2026-09-04",
       "title": "Gadjo Dilo",
@@ -130,6 +150,26 @@
       "description": "Un industriel bourru (Jean-Pierre Bacri) s’éprend d’une comédienne.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/ZFtpc4WbBsWyfGj8iLowZV/768x432?type=TEXT",
       "durationLabel": "107 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
+    },
+    {
+      "id": "arte-042391-000-A-2026-12-13",
+      "title": "Le nom de la rose",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/042391-000-A/le-nom-de-la-rose/",
+      "country": "FR",
+      "addedDate": "2026-12-13",
+      "availabilityStartDate": "2026-12-13T04:00:00Z",
+      "expiryDate": "2026-12-20T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-15T10:17:29.814Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "042391-000-A",
+      "description": "Avec Sean Connery, une adaptation à frissons de l'étourdissant polar médiéval d'Umberto Eco.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/fxCXxSgeXjXGGoDYWotque/768x432?type=TEXT",
+      "durationLabel": "125 min",
       "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
@@ -802,7 +842,7 @@
       "addedDate": "2026-12-07",
       "availabilityStartDate": "2026-12-07T04:00:00Z",
       "expiryDate": "2027-12-08T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-08T23:45:06.292Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -810,7 +850,9 @@
       "description": "Opioïde puissant, le fentanyl fait des ravages en Amérique du Nord. Comment l’Europe tente d'éviter l’hécatombe ?",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/iY5XDwe77XnEPn2Mw5PDed/768x432?type=TEXT",
       "durationLabel": "91 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-15T10:17:29.814Z"
     },
     {
       "id": "arte-129330-000-A-2026-11-20",
