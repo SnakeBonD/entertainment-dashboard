@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-16T00:22:50.190Z",
+  "lastUpdated": "2026-12-16T21:21:52.049Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -12,7 +12,7 @@
       "addedDate": "2026-12-14",
       "availabilityStartDate": "2026-12-14T04:00:00Z",
       "expiryDate": "2027-01-13T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-15T10:17:29.814Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -20,7 +20,9 @@
       "description": "Volker Schlöndorff et Margarethe von Trotta signent un film politique percutant, adapté du roman de Heinrich Böll.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/awmyfUMK3Pzw3UgnFJwVL3/768x432?type=TEXT",
       "durationLabel": "102 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-16T21:21:52.049Z"
     },
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -89,6 +91,26 @@
       "lastCheckedAt": "2026-09-30T18:06:44.557Z"
     },
     {
+      "id": "arte-036191-000-A-2026-12-15",
+      "title": "Le vieil homme et l'enfant",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/036191-000-A/le-vieil-homme-et-l-enfant/",
+      "country": "FR",
+      "addedDate": "2026-12-15",
+      "availabilityStartDate": "2026-12-15T04:00:00Z",
+      "expiryDate": "2027-03-15T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-16T21:21:52.049Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "036191-000-A",
+      "description": "Pendant la Seconde Guerre mondiale, un petit garçon juif est placé chez un couple, pétainiste et antisémite.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/PFJ3swZXRAB2Kg4QFsLFsE/768x432?type=TEXT",
+      "durationLabel": "84 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
+    },
+    {
       "id": "arte-040258-000-A-2026-09-23",
       "title": "Cette femme-là",
       "type": "movie",
@@ -142,7 +164,7 @@
       "addedDate": "2026-12-09",
       "availabilityStartDate": "2026-12-09T20:00:00Z",
       "expiryDate": "2027-03-09T19:58:55Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-12T06:06:16.977Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -150,7 +172,9 @@
       "description": "Un industriel bourru (Jean-Pierre Bacri) s’éprend d’une comédienne.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/ZFtpc4WbBsWyfGj8iLowZV/768x432?type=TEXT",
       "durationLabel": "107 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-16T21:21:52.049Z"
     },
     {
       "id": "arte-042391-000-A-2026-12-13",
