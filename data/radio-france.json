@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T14:05:44.420Z",
+  "lastUpdated": "2026-12-16T08:40:41.636Z",
   "items": [
     {
       "id": "radio-france-c7fbcaec-9c1e-4d57-b6d3-44c22281e57f",
@@ -48,6 +48,21 @@
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
     },
     {
+      "id": "radio-france-46b2cb5b-fb52-4c26-b1a7-64f76718e38e",
+      "title": "1963, Félicette première “Française” dans l’Espace - L'invitée : Guillemette Gauquelin-Koch",
+      "podcastTitle": "Affaires sensibles",
+      "station": "France Inter",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles/affaires-sensibles-l-invite-du-mardi-17-novembre-2026-3913888",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/bff1a1bd-0265-453f-b9d6-9b16c897f677/26774-17.11.2026-ITEMA_24755979-2026F22805S4321-NET_MFI_359BE885-6FE1-496B-957E-4A4715EE5DAD-27-e5b77be059507a1d3f98704efb66316e.m4a",
+      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2023/04/7b50cf5f-f5bd-4dc4-8b1d-b08666768dcf/1400x1400_sc_affaires-sensibles.jpg",
+      "publishedAt": "2026-12-15T14:41:00.000Z",
+      "durationLabel": "15 min",
+      "description": "équipe : Claire Teisseire, Rebecca Denantes, Franck Cognard, Valentine Chédebois, Stéphane Cosme, Hélène Bizieau, Frédéric Milano, François Audoin",
+      "provider": "radio-france",
+      "verifiedAt": "2026-12-16T08:40:41.636Z",
+      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
+    },
+    {
       "id": "radio-france-00dcf822-e02a-43af-b892-c86ca9270d7b",
       "title": "1963, Félicette première “Française” dans l’Espace- Le récit",
       "podcastTitle": "Affaires sensibles",
@@ -73,21 +88,6 @@
       "publishedAt": "2026-12-15T14:04:40.000Z",
       "durationLabel": "53 min",
       "description": "Aujourd’hui dans Affaires sensibles : l’incroyable histoire de Félicette, première Française à voyager dans l’espace.",
-      "provider": "radio-france",
-      "verifiedAt": "2026-12-15T14:05:44.420Z",
-      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
-    },
-    {
-      "id": "radio-france-bd64ca43-29ff-4f4a-be9e-86ae3ccacddc",
-      "title": "De Gaulle/Pompidou : le militaire et le professeur. L'invité : Arnaud Teyssier, historien",
-      "podcastTitle": "Affaires sensibles",
-      "station": "France Inter",
-      "url": "https://www.radiofrance.fr/franceinter/podcasts/affaires-sensibles/affaires-sensibles-l-invite-du-lundi-16-novembre-2026-8076923",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/0b91efaf-26e6-11e4-907f-782bcb6744eb/a3258084-1f9a-432a-9639-fa212649908c/26774-16.11.2026-ITEMA_24754114-2026F22805S4320-NET_MFI_CB24AEC7-73D1-41C7-913A-44320D00512C-27-b3f9d9458c19bafd8a9ce0e5d5054597.m4a",
-      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2023/04/7b50cf5f-f5bd-4dc4-8b1d-b08666768dcf/1400x1400_sc_affaires-sensibles.jpg",
-      "publishedAt": "2026-12-14T14:41:00.000Z",
-      "durationLabel": "15 min",
-      "description": "équipe : Claire Teisseire, Rebecca Denantes, Franck Cognard, Valentine Chédebois, Stéphane Cosme, Hélène Bizieau, Frédéric Milano, François Audoin - invités : Arnaud Teyssier Historien et essayiste, président du conseil scientifique de la Fondation Charles de Gaulle, professeur…",
       "provider": "radio-france",
       "verifiedAt": "2026-12-15T14:05:44.420Z",
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_0b91efaf-26e6-11e4-907f-782bcb6744eb.xml"
