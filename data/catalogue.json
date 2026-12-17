@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-17T06:32:02.569Z",
+  "lastUpdated": "2026-12-17T18:01:26.035Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -186,7 +186,7 @@
       "addedDate": "2026-12-13",
       "availabilityStartDate": "2026-12-13T04:00:00Z",
       "expiryDate": "2026-12-20T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-15T10:17:29.814Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -194,7 +194,9 @@
       "description": "Avec Sean Connery, une adaptation à frissons de l'étourdissant polar médiéval d'Umberto Eco.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/fxCXxSgeXjXGGoDYWotque/768x432?type=TEXT",
       "durationLabel": "125 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-17T18:01:26.035Z"
     },
     {
       "id": "arte-044534-000-A-2026-12-07",
@@ -349,6 +351,26 @@
       "selectionLabel": "Les vidéos les plus vues sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-09-20T16:27:15.697Z"
+    },
+    {
+      "id": "arte-109066-000-A-2026-12-16",
+      "title": "Les amours d'Anaïs",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/109066-000-A/les-amours-d-anais/",
+      "country": "FR",
+      "addedDate": "2026-12-16",
+      "availabilityStartDate": "2026-12-16T04:00:00Z",
+      "expiryDate": "2026-12-30T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-17T18:01:26.035Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "109066-000-A",
+      "description": "Une jeune femme (Anaïs Demoustier) s’éprend de l’épouse (Valeria Bruni Tedeschi) de son amant sexagénaire (Denis Podalydès).",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/wnH3YKEs5Z7M5VmDiiN2r5/768x432?type=TEXT",
+      "durationLabel": "93 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-110210-000-A-2026-09-16",
