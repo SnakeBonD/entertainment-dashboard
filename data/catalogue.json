@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-16T21:21:52.049Z",
+  "lastUpdated": "2026-12-17T06:32:02.569Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -547,28 +547,6 @@
       "selectionLabel": "Les vidéos les plus vues sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-09-17T17:14:31.267Z"
-    },
-    {
-      "id": "arte-122150-000-A-2026-10-10",
-      "title": "Byzance, mille ans qui ont changé le monde",
-      "type": "documentary",
-      "platform": "ARTE",
-      "url": "https://www.arte.tv/fr/videos/122150-000-A/byzance-mille-ans-qui-ont-change-le-monde/",
-      "country": "FR",
-      "addedDate": "2026-10-10",
-      "availabilityStartDate": "2026-10-10T03:00:00Z",
-      "expiryDate": "2026-12-17T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-10-20T05:12:51.869Z",
-      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
-      "provider": "arte",
-      "externalId": "122150-000-A",
-      "description": "D’Istanbul jusqu’au Louvre, une exploration des mille ans d’histoire de l’Empire byzantin, de 330 à 1453.",
-      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/tWWvrYYctgBPfp4bT4PVrR/768x432?type=TEXT",
-      "durationLabel": "90 min",
-      "selectionLabel": "Les vidéos les plus vues sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-11-25T08:44:20.026Z"
     },
     {
       "id": "arte-122704-001-A-2026-09-22",
