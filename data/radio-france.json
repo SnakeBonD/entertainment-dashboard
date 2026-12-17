@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T21:11:22.810Z",
+  "lastUpdated": "2026-12-17T06:02:55.365Z",
   "items": [
     {
       "id": "radio-france-31e5d3c8-2eca-4760-94a9-335c2b711ff9",
@@ -8,13 +8,13 @@
       "podcastTitle": "Les pieds sur terre",
       "station": "France Culture",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/da15635b-b800-4c94-b502-02c8cb616cbd/18722-16.12.2026-ITEMA_24795423-2026C6612S0350-NET_MFC_63ED3777-DA39-43E4-AE21-46C69F3DB5BC-25-b4535876c0cce4a1a20b1ceb852fb95b.m4a",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/deba77d9-7844-4746-8b90-5ab81ea934ab/27742-16.12.2026-ITEMA_24795441-2026C6612S0350-NET_MFC_63ED3777-DA39-43E4-AE21-46C69F3DB5BC-25-b4535876c0cce4a1a20b1ceb852fb95b.m4a",
       "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
       "publishedAt": "2026-12-16T12:30:00.000Z",
       "durationLabel": "32 min",
       "description": "Claude a longtemps cheminé avant de devenir cueilleur de plantes. Après avoir quitté un travail dans une entreprise de télécommunications, il part dans la Creuse se former à l'herboristerie et rencontre Lucile. Ensemble, ils cherchent la voie du sauvage, du simple, du beau. Réci…",
       "provider": "radio-france",
-      "verifiedAt": "2026-12-16T21:11:22.810Z",
+      "verifiedAt": "2026-12-17T06:02:55.365Z",
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
     },
     {
@@ -23,13 +23,13 @@
       "podcastTitle": "Les pieds sur terre",
       "station": "France Culture",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/les-aspirantes-mannequins-et-la-fausse-agence-2217526",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/2b28dcf5-089c-41bf-9325-568e4f06ca91/27742-15.12.2026-ITEMA_24793965-2026C6612S0349-NET_MFC_9CC0843A-50B3-47E3-AF65-579C703183E9-25-5e1868536a1a61bf248c4a5590d2ed18.m4a",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/87ab7f42-bb7f-434a-9525-40d473150ce4/18722-15.12.2026-ITEMA_24793947-2026C6612S0349-NET_MFC_9CC0843A-50B3-47E3-AF65-579C703183E9-25-5e1868536a1a61bf248c4a5590d2ed18.m4a",
       "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
       "publishedAt": "2026-12-15T12:30:00.000Z",
       "durationLabel": "30 min",
       "description": "Laurine et Marine ont été victimes d’une fausse agence de mannequin. Une affaire d’escroquerie tentaculaire commise entre 2018 et 2020 sur 123 personnes, dont une centaine d’aspirantes mannequin, pour un préjudice total de 125 000 euros. Quatre personnes doivent être jugées en m…",
       "provider": "radio-france",
-      "verifiedAt": "2026-12-15T14:05:44.420Z",
+      "verifiedAt": "2026-12-17T06:02:55.365Z",
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
     },
     {
