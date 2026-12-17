@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T06:02:55.365Z",
+  "lastUpdated": "2026-12-17T13:22:28.366Z",
   "items": [
+    {
+      "id": "radio-france-995ce298-7609-4b8a-9212-c337b5397df2",
+      "title": "La fanfare, la révolution : Nolan, le piano et les mortiers",
+      "podcastTitle": "Les pieds sur terre",
+      "station": "France Culture",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/nolan-le-piano-et-les-mortiers-6936288",
+      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/f701c0d6-5a0c-4172-aea1-52f06d624587/27742-17.12.2026-ITEMA_24796805-2026C6612S0351-NET_MFC_FEEB58AC-7CD5-47C2-B056-312187755A59-25-a79bbf2e65272401957d90dbc4e88e3c.m4a",
+      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
+      "publishedAt": "2026-12-17T12:30:00.000Z",
+      "durationLabel": "29 min",
+      "description": "Le soir du 17 octobre 2026, Nolan, un jeune Lyonnais, se retrouve au milieu des pillages et des affrontements. Il se réfugie dans une boutique de piano pour défendre le propriétaire et jouer un peu de musique avant de se faire arrêter pour possession de mortiers.",
+      "provider": "radio-france",
+      "verifiedAt": "2026-12-17T13:22:28.366Z",
+      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
+    },
     {
       "id": "radio-france-31e5d3c8-2eca-4760-94a9-335c2b711ff9",
       "title": "Claude et Lucile, et la cueillette sauvage",
@@ -30,21 +45,6 @@
       "description": "Laurine et Marine ont été victimes d’une fausse agence de mannequin. Une affaire d’escroquerie tentaculaire commise entre 2018 et 2020 sur 123 personnes, dont une centaine d’aspirantes mannequin, pour un préjudice total de 125 000 euros. Quatre personnes doivent être jugées en m…",
       "provider": "radio-france",
       "verifiedAt": "2026-12-17T06:02:55.365Z",
-      "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
-    },
-    {
-      "id": "radio-france-3ecc5b85-67de-4529-9c97-4df9f6a742af",
-      "title": "Profession douanier",
-      "podcastTitle": "Les pieds sur terre",
-      "station": "France Culture",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre",
-      "audioUrl": "https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/14303c46-3c2f-486f-a063-fadf9719bff3/3e6afa04-379c-4b76-9689-6cf8155a6e6d/27742-14.12.2026-ITEMA_24792001-2026C6612S0348-NET_MFC_C7815650-5E7A-4567-8F08-38633740AEB3-25-d7bea88cd2409502b3bb07c3c26743eb.m4a",
-      "imageUrl": "https://www.radiofrance.fr/s3/cruiser-production/2022/06/a7fc766f-3e49-45a0-a41f-5512d5c0f8c1/1400x1400_les-pieds-sur-terre.jpg",
-      "publishedAt": "2026-12-14T12:30:00.000Z",
-      "durationLabel": "30 min",
-      "description": "Dans les aéroports, sur les routes ou près des frontières, les agents et agentes des douanes contrôlent inlassablement les flux de marchandises. De la \"mule\" au perroquet, entre stupéfiants, pillage archéologique et espèce protégée, trois histoires de la douane au quotidien.",
-      "provider": "radio-france",
-      "verifiedAt": "2026-12-15T14:05:44.420Z",
       "sourceUrl": "https://radiofrance-podcast.net/podcast09/podcast_14303c46-3c2f-486f-a063-fadf9719bff3.xml"
     },
     {
