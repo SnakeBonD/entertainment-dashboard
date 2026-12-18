@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-17T18:01:26.035Z",
+  "lastUpdated": "2026-12-18T05:51:27.740Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -100,7 +100,7 @@
       "addedDate": "2026-12-15",
       "availabilityStartDate": "2026-12-15T04:00:00Z",
       "expiryDate": "2027-03-15T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-16T21:21:52.049Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -108,7 +108,9 @@
       "description": "Pendant la Seconde Guerre mondiale, un petit garçon juif est placé chez un couple, pétainiste et antisémite.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/PFJ3swZXRAB2Kg4QFsLFsE/768x432?type=TEXT",
       "durationLabel": "84 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-18T05:51:27.740Z"
     },
     {
       "id": "arte-040258-000-A-2026-09-23",
@@ -197,6 +199,26 @@
       "selectionLabel": "Les programmes les plus vus sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-12-17T18:01:26.035Z"
+    },
+    {
+      "id": "arte-042391-000-A-2026-12-17",
+      "title": "Le nom de la rose",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/042391-000-A/le-nom-de-la-rose/",
+      "country": "FR",
+      "addedDate": "2026-12-17",
+      "availabilityStartDate": "2026-12-17T15:30:00Z",
+      "expiryDate": "2026-12-20T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-18T05:51:27.740Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "042391-000-A",
+      "description": "Avec Sean Connery, une adaptation à frissons de l'étourdissant polar médiéval d'Umberto Eco.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/eJTtMzjKNpQGCTKzs6Dis5/768x432?type=TEXT",
+      "durationLabel": "125 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-044534-000-A-2026-12-07",
