@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-21T11:49:49.302Z",
+  "lastUpdated": "2026-12-21T21:15:58.404Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -350,6 +350,26 @@
       "description": "Une jeune femme (Anaïs Demoustier) s’éprend de l’épouse (Valeria Bruni Tedeschi) de son amant sexagénaire (Denis Podalydès).",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/wnH3YKEs5Z7M5VmDiiN2r5/768x432?type=TEXT",
       "durationLabel": "93 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
+    },
+    {
+      "id": "arte-109753-000-A-2026-12-20",
+      "title": "Quand la panthère rose s'emmêle",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/109753-000-A/quand-la-panthere-rose-s-emmele/",
+      "country": "FR",
+      "addedDate": "2026-12-20",
+      "availabilityStartDate": "2026-12-20T04:00:00Z",
+      "expiryDate": "2027-01-19T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-21T21:15:58.404Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "109753-000-A",
+      "description": "Toujours signé Blake Edwards, le 4e tome des aventures de l’inénarrable inspecteur Clouseau.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/N4Wm96j2bYxxiHap4fQbBg/768x432?type=TEXT",
+      "durationLabel": "100 min",
       "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
@@ -802,7 +822,7 @@
       "addedDate": "2026-12-11",
       "availabilityStartDate": "2026-12-11T04:00:00Z",
       "expiryDate": "2027-01-10T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-20T05:36:06.337Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -810,7 +830,9 @@
       "description": "Cinq animaux, une mission : survivre dans le nouveau monde à bord d'un voilier. Ces amis hors du commun n'y parviendront qu'en unissant leurs forces.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/PPQNTAyiMVWqEtKWso7jj6/768x432?type=TEXT",
       "durationLabel": "82 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-21T21:15:58.404Z"
     },
     {
       "id": "arte-128668-000-A-2026-11-16",
