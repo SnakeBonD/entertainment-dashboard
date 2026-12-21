@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-20T05:36:08.551Z",
+  "lastUpdated": "2026-12-21T11:49:49.302Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -1296,19 +1296,17 @@
       "platform": "TV5MONDE+",
       "url": "https://www.tv5mondeplus.com/fr/series/comedie/allo-tribunal",
       "country": "FR",
-      "addedDate": "2026-12-08",
+      "addedDate": "2026-12-15",
       "expiryDate": null,
-      "verified": false,
-      "verifiedAt": "2026-12-16T00:22:50.190Z",
+      "verified": true,
+      "verifiedAt": "2026-12-21T11:49:49.302Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
       "externalId": "series-comedie-dramatique-allo-tribunal",
       "description": "À Bissauville, la capitale du Zamboland, le système judiciaire se veut exemplaire. Intransigeante, la juge Savhera s'attèle à faire scrupuleusement appliquer la loi. Et face à une salle d'audience surchauffée, elle peut compter sur l'officier Wanderma pour faire respecter l'ordr…",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/106718612_74079A/posters/2276b2d53d4323ddfcb288dd734e00c5/2276b2d53d4323ddfcb288dd734e00c5.jpg",
       "durationLabel": null,
-      "selectionLabel": "Sélection officielle TV5MONDE+",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-12-19T10:03:12.866Z"
+      "selectionLabel": "Sélection officielle TV5MONDE+"
     },
     {
       "id": "tv5mondeplus-series-comedie-dramatique-boomerang-1",
@@ -1357,7 +1355,7 @@
       "country": "FR",
       "addedDate": "2026-12-15",
       "expiryDate": null,
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-19T10:03:12.866Z",
       "sourceUrl": "https://www.tv5mondeplus.com/film-et-serie-sitemap.xml",
       "provider": "tv5mondeplus",
@@ -1365,7 +1363,9 @@
       "description": "À Ratanga, pendant qu'un groupe d'élèves entame sa dernière année au lycée, une mort suspecte ébranle le personnel de l'hôpital. Entre intrigue initiatique, policière et romantique, les destins se croisent...",
       "imageUrl": "https://assets.tv5mondeplus.com/imagescaler002/tv5monde/tv5mondeplus/assets/107425470_74079A/posters/83261b1fdbaeb12a6b38863c0e01ce25/83261b1fdbaeb12a6b38863c0e01ce25.jpg",
       "durationLabel": null,
-      "selectionLabel": "Sélection officielle TV5MONDE+"
+      "selectionLabel": "Sélection officielle TV5MONDE+",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-21T11:49:49.302Z"
     }
   ]
 }
