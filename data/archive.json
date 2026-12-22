@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-20T05:36:08.551Z",
+  "lastUpdated": "2026-12-22T06:59:48.268Z",
   "items": [
     {
       "id": "epic-b8cc76ce7d6645f0a282b843a072cc78-2026-09-03",
@@ -1371,6 +1371,54 @@
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-12-20T05:36:06.337Z",
       "archivedAt": "2026-12-20T05:36:08.551Z",
+      "archiveReason": "expired"
+    },
+    {
+      "id": "arte-044534-000-A-2026-12-07",
+      "title": "Le choix des armes",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/044534-000-A/le-choix-des-armes/",
+      "country": "FR",
+      "addedDate": "2026-12-07",
+      "availabilityStartDate": "2026-12-07T04:00:00Z",
+      "expiryDate": "2026-12-22T04:00:00Z",
+      "verified": false,
+      "verifiedAt": "2026-12-08T23:45:06.292Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "044534-000-A",
+      "description": "Un fugitif incontrôlable se réfugie chez un truand repenti... Avec Catherine Deneuve, Yves Montand, Gérard Lanvin et Michel Galabru.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/8Fh66KvSskWzGi3fwDZdA5/768x432?type=TEXT",
+      "durationLabel": "130 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-11T06:06:45.999Z",
+      "archivedAt": "2026-12-22T06:59:48.268Z",
+      "archiveReason": "expired"
+    },
+    {
+      "id": "arte-134439-000-A-2026-11-22",
+      "title": "Un cerveau d'un milliard de dollars",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/134439-000-A/un-cerveau-d-un-milliard-de-dollars/",
+      "country": "FR",
+      "addedDate": "2026-11-22",
+      "availabilityStartDate": "2026-11-22T04:00:00Z",
+      "expiryDate": "2026-12-22T04:00:00Z",
+      "verified": false,
+      "verifiedAt": "2026-12-02T11:16:18.489Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "134439-000-A",
+      "description": "Par Ken Russell, un film d’espionnage typique des sixties, avec Françoise Dorléac et Michael Caine en anti James Bond.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/vsALkNwBLKqbRrgWn77Kyh/768x432?type=TEXT",
+      "durationLabel": "104 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-03T15:16:16.498Z",
+      "archivedAt": "2026-12-22T06:59:48.268Z",
       "archiveReason": "expired"
     }
   ]
