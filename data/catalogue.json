@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-22T19:36:35.362Z",
+  "lastUpdated": "2026-12-23T06:29:10.796Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -813,28 +813,6 @@
       "selectionLabel": "Les programmes les plus vus sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-12-21T21:15:58.404Z"
-    },
-    {
-      "id": "arte-128668-000-A-2026-11-16",
-      "title": "Je suis toujours là",
-      "type": "movie",
-      "platform": "ARTE",
-      "url": "https://www.arte.tv/fr/videos/128668-000-A/je-suis-toujours-la/",
-      "country": "FR",
-      "addedDate": "2026-11-16",
-      "availabilityStartDate": "2026-11-16T04:00:00Z",
-      "expiryDate": "2026-12-23T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-11-25T08:44:20.026Z",
-      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
-      "provider": "arte",
-      "externalId": "128668-000-A",
-      "description": "Walter Salles retrace la disparition d'un ancien député brésilien durant la dictature à travers le combat de sa famille pour faire reconnaître son meurtre.",
-      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/8f7f4UPtfnQp9NCShK6beZ/768x432?type=TEXT",
-      "durationLabel": "130 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-11-26T08:51:11.338Z"
     },
     {
       "id": "arte-128877-000-A-2026-12-07",
