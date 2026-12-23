@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-23T11:28:54.076Z",
+  "lastUpdated": "2026-12-23T19:15:56.791Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -23,6 +23,26 @@
       "selectionLabel": "Les programmes les plus vus sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-12-16T21:21:52.049Z"
+    },
+    {
+      "id": "arte-010729-000-A-2026-12-22",
+      "title": "La femme de paille",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/010729-000-A/la-femme-de-paille/",
+      "country": "FR",
+      "addedDate": "2026-12-22",
+      "availabilityStartDate": "2026-12-22T04:00:00Z",
+      "expiryDate": "2027-01-21T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-23T19:15:56.791Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "010729-000-A",
+      "description": "Un crime presque parfait avec un tandem de choc : Gina Lollobrigida et Sean Connery !",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/4ejh97ti8rEvDhMZFJzZQP/768x432?type=TEXT",
+      "durationLabel": "113 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -320,7 +340,7 @@
       "addedDate": "2026-12-16",
       "availabilityStartDate": "2026-12-16T04:00:00Z",
       "expiryDate": "2026-12-30T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-17T18:01:26.035Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -328,7 +348,9 @@
       "description": "Une jeune femme (Anaïs Demoustier) s’éprend de l’épouse (Valeria Bruni Tedeschi) de son amant sexagénaire (Denis Podalydès).",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/wnH3YKEs5Z7M5VmDiiN2r5/768x432?type=TEXT",
       "durationLabel": "93 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-23T19:15:56.791Z"
     },
     {
       "id": "arte-109753-000-A-2026-12-20",
@@ -1008,6 +1030,26 @@
       "description": "Avec une Keira Knightley incandescente, Joe Wright signe une éblouissante adaptation du chef-d’œuvre de Léon Tolstoï.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/u3VqFvdr5Ws6kNQ4PrcWDG/768x432?type=TEXT",
       "durationLabel": "121 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
+    },
+    {
+      "id": "arte-133254-000-A-2026-12-22",
+      "title": "Michael Jackson's This Is It!",
+      "type": "documentary",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/133254-000-A/michael-jackson-s-this-is-it/",
+      "country": "FR",
+      "addedDate": "2026-12-22",
+      "availabilityStartDate": "2026-12-22T04:00:00Z",
+      "expiryDate": "2027-12-22T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-23T19:15:56.791Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "133254-000-A",
+      "description": "Les préparatifs de la tournée \"This Is It\" de Michael Jackson, brutalement interrompus par la disparition de la star.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/bWNfySEiwduZw5uhtVaqvd/768x432?type=TEXT",
+      "durationLabel": "100 min",
       "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
