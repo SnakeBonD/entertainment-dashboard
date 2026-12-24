@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-23T19:15:56.791Z",
+  "lastUpdated": "2026-12-24T06:39:48.418Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -89,28 +89,6 @@
       "lastCheckedAt": "2026-12-05T08:22:09.918Z"
     },
     {
-      "id": "arte-025621-000-A-2026-09-25",
-      "title": "La princesse de Clèves",
-      "type": "movie",
-      "platform": "ARTE",
-      "url": "https://www.arte.tv/fr/videos/025621-000-A/la-princesse-de-cleves/",
-      "country": "FR",
-      "addedDate": "2026-09-25",
-      "availabilityStartDate": "2026-09-25T08:30:00Z",
-      "expiryDate": "2026-12-24T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-09-28T19:49:00.621Z",
-      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
-      "provider": "arte",
-      "externalId": "025621-000-A",
-      "description": "Avec Marina Vlady et Jean Marais, une adaptation fidèle, d’un somptueux classicisme, du roman de Madame de La Fayette.",
-      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/MWRi2mapnhBV8kGxSa2f7A/768x432?type=TEXT",
-      "durationLabel": "108 min",
-      "selectionLabel": "Les vidéos les plus vues sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-09-30T18:06:44.557Z"
-    },
-    {
       "id": "arte-036191-000-A-2026-12-15",
       "title": "Le vieil homme et l'enfant",
       "type": "movie",
@@ -153,28 +131,6 @@
       "selectionLabel": "Les vidéos les plus vues sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-10-04T16:59:58.302Z"
-    },
-    {
-      "id": "arte-041743-001-A-2026-10-25",
-      "title": "Le comte de Monte-Cristo (1/2)",
-      "type": "movie",
-      "platform": "ARTE",
-      "url": "https://www.arte.tv/fr/videos/041743-001-A/le-comte-de-monte-cristo-1-2/",
-      "country": "FR",
-      "addedDate": "2026-10-25",
-      "availabilityStartDate": "2026-10-25T04:00:00Z",
-      "expiryDate": "2026-12-24T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-10-27T18:13:22.368Z",
-      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
-      "provider": "arte",
-      "externalId": "041743-001-A",
-      "description": "Jean Marais dans la première adaptation en couleur du célèbre roman d’Alexandre Dumas.",
-      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/BDfgPCXyk7fh9sJ5EFsJrV/768x432?type=TEXT",
-      "durationLabel": "96 min",
-      "selectionLabel": "Les vidéos les plus vues sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-11-25T08:44:20.026Z"
     },
     {
       "id": "arte-041958-000-A-2026-12-09",
@@ -307,6 +263,26 @@
       "selectionLabel": "Les vidéos les plus vues sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-10-27T18:13:22.368Z"
+    },
+    {
+      "id": "arte-104001-000-A-2026-04-20",
+      "title": "Clint Eastwood",
+      "type": "documentary",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/104001-000-A/clint-eastwood-la-derniere-legende/",
+      "country": "FR",
+      "addedDate": "2026-04-20",
+      "availabilityStartDate": "2026-04-20T14:45:00Z",
+      "expiryDate": "2026-12-30T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-24T06:39:47.008Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "104001-000-A",
+      "description": "Toujours actif à 90 ans passés : Clint Eastwood est la dernière légende de Hollywood. Retour sur un parcours unique.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/nn37aYfpQmuS8SukyTS2p4/768x432?type=TEXT",
+      "durationLabel": "78 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-106236-035-A-2026-09-15",

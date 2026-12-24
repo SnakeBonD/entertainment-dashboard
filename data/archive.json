@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-23T06:29:10.796Z",
+  "lastUpdated": "2026-12-24T06:39:48.418Z",
   "items": [
     {
       "id": "epic-b8cc76ce7d6645f0a282b843a072cc78-2026-09-03",
@@ -1443,6 +1443,54 @@
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-11-26T08:51:11.338Z",
       "archivedAt": "2026-12-23T06:29:10.796Z",
+      "archiveReason": "expired"
+    },
+    {
+      "id": "arte-025621-000-A-2026-09-25",
+      "title": "La princesse de Clèves",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/025621-000-A/la-princesse-de-cleves/",
+      "country": "FR",
+      "addedDate": "2026-09-25",
+      "availabilityStartDate": "2026-09-25T08:30:00Z",
+      "expiryDate": "2026-12-24T04:00:00Z",
+      "verified": false,
+      "verifiedAt": "2026-09-28T19:49:00.621Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "025621-000-A",
+      "description": "Avec Marina Vlady et Jean Marais, une adaptation fidèle, d’un somptueux classicisme, du roman de Madame de La Fayette.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/MWRi2mapnhBV8kGxSa2f7A/768x432?type=TEXT",
+      "durationLabel": "108 min",
+      "selectionLabel": "Les vidéos les plus vues sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-09-30T18:06:44.557Z",
+      "archivedAt": "2026-12-24T06:39:48.418Z",
+      "archiveReason": "expired"
+    },
+    {
+      "id": "arte-041743-001-A-2026-10-25",
+      "title": "Le comte de Monte-Cristo (1/2)",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/041743-001-A/le-comte-de-monte-cristo-1-2/",
+      "country": "FR",
+      "addedDate": "2026-10-25",
+      "availabilityStartDate": "2026-10-25T04:00:00Z",
+      "expiryDate": "2026-12-24T04:00:00Z",
+      "verified": false,
+      "verifiedAt": "2026-10-27T18:13:22.368Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "041743-001-A",
+      "description": "Jean Marais dans la première adaptation en couleur du célèbre roman d’Alexandre Dumas.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/BDfgPCXyk7fh9sJ5EFsJrV/768x432?type=TEXT",
+      "durationLabel": "96 min",
+      "selectionLabel": "Les vidéos les plus vues sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-11-25T08:44:20.026Z",
+      "archivedAt": "2026-12-24T06:39:48.418Z",
       "archiveReason": "expired"
     }
   ]
