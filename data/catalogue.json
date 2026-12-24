@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-24T11:28:43.647Z",
+  "lastUpdated": "2026-12-24T19:12:43.639Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -34,7 +34,7 @@
       "addedDate": "2026-12-22",
       "availabilityStartDate": "2026-12-22T04:00:00Z",
       "expiryDate": "2027-01-21T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-23T19:15:56.791Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -42,7 +42,9 @@
       "description": "Un crime presque parfait avec un tandem de choc : Gina Lollobrigida et Sean Connery !",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/4ejh97ti8rEvDhMZFJzZQP/768x432?type=TEXT",
       "durationLabel": "113 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-24T19:12:43.639Z"
     },
     {
       "id": "arte-022305-000-A-2026-09-04",
@@ -131,6 +133,26 @@
       "selectionLabel": "Les vidéos les plus vues sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-10-04T16:59:58.302Z"
+    },
+    {
+      "id": "arte-041219-000-A-2026-12-23",
+      "title": "Le mystère de la chambre jaune",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/041219-000-A/le-mystere-de-la-chambre-jaune/",
+      "country": "FR",
+      "addedDate": "2026-12-23",
+      "availabilityStartDate": "2026-12-23T11:08:45Z",
+      "expiryDate": "2027-01-22T22:59:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-24T19:12:43.639Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "041219-000-A",
+      "description": "Avec Denis Podalydès, Pierre Arditi et Sabine Azéma, la célèbre enquête de Rouletabille revue par Bruno Podalydès.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/35h8MXVSsgeURKgHX7SUFj/768x432?type=TEXT",
+      "durationLabel": "115 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-041958-000-A-2026-12-09",
@@ -1018,7 +1040,7 @@
       "addedDate": "2026-12-22",
       "availabilityStartDate": "2026-12-22T04:00:00Z",
       "expiryDate": "2027-12-22T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-23T19:15:56.791Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -1026,7 +1048,9 @@
       "description": "Les préparatifs de la tournée \"This Is It\" de Michael Jackson, brutalement interrompus par la disparition de la star.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/bWNfySEiwduZw5uhtVaqvd/768x432?type=TEXT",
       "durationLabel": "100 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-24T19:12:43.639Z"
     },
     {
       "id": "arte-133808-000-A-2026-10-01",
