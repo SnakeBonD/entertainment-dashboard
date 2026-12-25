@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-24T19:12:43.639Z",
+  "lastUpdated": "2026-12-25T06:54:27.964Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -745,28 +745,6 @@
       "selectionLabel": "Les vidéos les plus vues sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-10-10T17:27:15.657Z"
-    },
-    {
-      "id": "arte-126143-000-A-2026-11-18",
-      "title": "Le roman de Jim",
-      "type": "movie",
-      "platform": "ARTE",
-      "url": "https://www.arte.tv/fr/videos/126143-000-A/le-roman-de-jim/",
-      "country": "FR",
-      "addedDate": "2026-11-18",
-      "availabilityStartDate": "2026-11-18T04:00:00Z",
-      "expiryDate": "2026-12-25T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-11-26T08:51:11.338Z",
-      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
-      "provider": "arte",
-      "externalId": "126143-000-A",
-      "description": "Avec Karim Leklou, un film des frères Larrieu sur l'adoption, entre amour fusionnel et séparation brutale.",
-      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/4eo2yWqQuPWUtoBYo3adHP/768x432?type=TEXT",
-      "durationLabel": "98 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-11-27T09:00:18.538Z"
     },
     {
       "id": "arte-126168-000-A-2026-10-16",
