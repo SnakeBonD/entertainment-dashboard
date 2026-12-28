@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-28T13:07:13.466Z",
+  "lastUpdated": "2026-12-28T22:56:12.351Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -113,6 +113,26 @@
       "lastCheckedAt": "2026-12-18T05:51:27.740Z"
     },
     {
+      "id": "arte-036710-000-A-2026-12-24",
+      "title": "Shakespeare in Love",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/036710-000-A/shakespeare-in-love/",
+      "country": "FR",
+      "addedDate": "2026-12-24",
+      "availabilityStartDate": "2026-12-24T04:00:00Z",
+      "expiryDate": "2027-01-23T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-28T22:56:12.351Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "036710-000-A",
+      "description": "Une réjouissante comédie romantique au casting prestigieux : Gwyneth Paltrow, Joseph Fiennes, Ben Affleck, Colin Firth.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/9nJcjUkijUBiueJyXw9SHe/768x432?type=TEXT",
+      "durationLabel": "117 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
+    },
+    {
       "id": "arte-040258-000-A-2026-09-23",
       "title": "Cette femme-là",
       "type": "movie",
@@ -221,6 +241,26 @@
       "lastCheckedAt": "2026-09-18T16:41:39.840Z"
     },
     {
+      "id": "arte-062854-000-A-2026-11-07",
+      "title": "La chute de l'Empire romain",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/062854-000-A/la-chute-de-l-empire-romain/",
+      "country": "FR",
+      "addedDate": "2026-11-07",
+      "availabilityStartDate": "2026-11-07T04:00:00Z",
+      "expiryDate": "2027-02-28T22:59:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-28T22:56:12.351Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "062854-000-A",
+      "description": "Un péplum ample et spectaculaire, avec Sophia Loren, Alec Guinness, James Mason, Mel Ferrer et Omar Sharif.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/GEot2FUGmeVAQWci7CccQG/768x432?type=TEXT",
+      "durationLabel": "173 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
+    },
+    {
       "id": "arte-077273-000-A-2026-09-16",
       "title": "Rester vertical",
       "type": "movie",
@@ -295,9 +335,9 @@
       "country": "FR",
       "addedDate": "2026-04-20",
       "availabilityStartDate": "2026-04-20T14:45:00Z",
-      "expiryDate": "2026-12-30T04:00:00Z",
+      "expiryDate": "2027-05-28T03:00:00Z",
       "verified": true,
-      "verifiedAt": "2026-12-24T06:39:47.008Z",
+      "verifiedAt": "2026-12-28T22:56:12.351Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
       "externalId": "104001-000-A",
