@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-29T12:33:26.053Z",
+  "lastUpdated": "2026-12-29T20:25:13.443Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -250,7 +250,7 @@
       "addedDate": "2026-11-07",
       "availabilityStartDate": "2026-11-07T04:00:00Z",
       "expiryDate": "2027-02-28T22:59:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-28T22:56:12.351Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -258,7 +258,9 @@
       "description": "Un péplum ample et spectaculaire, avec Sophia Loren, Alec Guinness, James Mason, Mel Ferrer et Omar Sharif.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/GEot2FUGmeVAQWci7CccQG/768x432?type=TEXT",
       "durationLabel": "173 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-29T20:25:13.443Z"
     },
     {
       "id": "arte-077273-000-A-2026-09-16",
@@ -336,7 +338,7 @@
       "addedDate": "2026-04-20",
       "availabilityStartDate": "2026-04-20T14:45:00Z",
       "expiryDate": "2027-05-28T03:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-28T22:56:12.351Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -344,7 +346,9 @@
       "description": "Toujours actif à 90 ans passés : Clint Eastwood est la dernière légende de Hollywood. Retour sur un parcours unique.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/nn37aYfpQmuS8SukyTS2p4/768x432?type=TEXT",
       "durationLabel": "78 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-29T20:25:13.443Z"
     },
     {
       "id": "arte-106236-035-A-2026-09-15",
@@ -378,17 +382,15 @@
       "addedDate": "2026-12-16",
       "availabilityStartDate": "2026-12-16T04:00:00Z",
       "expiryDate": "2026-12-30T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-12-17T18:01:26.035Z",
+      "verified": true,
+      "verifiedAt": "2026-12-29T20:25:13.443Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
       "externalId": "109066-000-A",
       "description": "Une jeune femme (Anaïs Demoustier) s’éprend de l’épouse (Valeria Bruni Tedeschi) de son amant sexagénaire (Denis Podalydès).",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/wnH3YKEs5Z7M5VmDiiN2r5/768x432?type=TEXT",
       "durationLabel": "93 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-12-23T19:15:56.791Z"
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-109753-000-A-2026-12-20",
@@ -840,17 +842,15 @@
       "addedDate": "2026-12-11",
       "availabilityStartDate": "2026-12-11T04:00:00Z",
       "expiryDate": "2027-01-10T04:00:00Z",
-      "verified": false,
-      "verifiedAt": "2026-12-20T05:36:06.337Z",
+      "verified": true,
+      "verifiedAt": "2026-12-29T20:25:13.443Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
       "externalId": "127960-000-A",
       "description": "Cinq animaux, une mission : survivre dans le nouveau monde à bord d'un voilier. Ces amis hors du commun n'y parviendront qu'en unissant leurs forces.",
-      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/PPQNTAyiMVWqEtKWso7jj6/768x432?type=TEXT",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/jQs4TAm4YA3KCznDYQjbEn/768x432?type=TEXT",
       "durationLabel": "82 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-12-21T21:15:58.404Z"
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-128877-000-A-2026-12-07",
@@ -1016,7 +1016,7 @@
       "addedDate": "2026-12-20",
       "availabilityStartDate": "2026-12-20T20:00:00Z",
       "expiryDate": "2027-01-19T20:03:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-22T19:36:35.362Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -1024,6 +1024,28 @@
       "description": "Avec une Keira Knightley incandescente, Joe Wright signe une éblouissante adaptation du chef-d’œuvre de Léon Tolstoï.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/u3VqFvdr5Ws6kNQ4PrcWDG/768x432?type=TEXT",
       "durationLabel": "121 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-29T20:25:13.443Z"
+    },
+    {
+      "id": "arte-133185-001-A-2026-12-22",
+      "title": "Cuba - États-Unis : tensions dans les Caraïbes",
+      "type": "documentary",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/133185-001-A/zone-de-conflit-les-crises-mondiales-en-bref/",
+      "country": "FR",
+      "addedDate": "2026-12-22",
+      "availabilityStartDate": "2026-12-22T04:00:00Z",
+      "expiryDate": "2031-12-21T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-29T20:25:13.443Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "133185-001-A",
+      "description": "Alors que Cuba traverse une crise profonde, entre pénuries et sanctions américaines, le régime peut-il encore tenir ?",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/86bNuektqkCrkRtirguYFS/768x432?type=TEXT",
+      "durationLabel": "29 min",
       "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
