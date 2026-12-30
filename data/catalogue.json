@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-30T07:11:19.654Z",
+  "lastUpdated": "2026-12-30T19:52:17.343Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -100,7 +100,7 @@
       "addedDate": "2026-12-24",
       "availabilityStartDate": "2026-12-24T04:00:00Z",
       "expiryDate": "2027-01-23T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-28T22:56:12.351Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -108,7 +108,9 @@
       "description": "Une réjouissante comédie romantique au casting prestigieux : Gwyneth Paltrow, Joseph Fiennes, Ben Affleck, Colin Firth.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/9nJcjUkijUBiueJyXw9SHe/768x432?type=TEXT",
       "durationLabel": "117 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-30T19:52:17.343Z"
     },
     {
       "id": "arte-040258-000-A-2026-09-23",
@@ -239,6 +241,26 @@
       "selectionLabel": "Les programmes les plus vus sur ARTE",
       "verificationNote": "not_in_current_selection",
       "lastCheckedAt": "2026-12-29T20:25:13.443Z"
+    },
+    {
+      "id": "arte-073011-000-A-2026-12-29",
+      "title": "Elizabeth",
+      "type": "movie",
+      "platform": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/073011-000-A/elizabeth/",
+      "country": "FR",
+      "addedDate": "2026-12-29",
+      "availabilityStartDate": "2026-12-29T04:00:00Z",
+      "expiryDate": "2027-01-28T04:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-30T19:52:17.343Z",
+      "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
+      "provider": "arte",
+      "externalId": "073011-000-A",
+      "description": "Emmenée par une Cate Blanchett souveraine, une somptueuse évocation des jeunes années du règne d’Élisabeth Ire d’Angleterre.",
+      "imageUrl": "https://api-cdn.arte.tv/img/v2/image/mzqwERMhHvE3JV8kRfv9eQ/768x432?type=TEXT",
+      "durationLabel": "117 min",
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-077273-000-A-2026-09-16",
@@ -996,7 +1018,7 @@
       "addedDate": "2026-12-22",
       "availabilityStartDate": "2026-12-22T04:00:00Z",
       "expiryDate": "2031-12-21T04:00:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-29T20:25:13.443Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -1004,7 +1026,9 @@
       "description": "Alors que Cuba traverse une crise profonde, entre pénuries et sanctions américaines, le régime peut-il encore tenir ?",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/86bNuektqkCrkRtirguYFS/768x432?type=TEXT",
       "durationLabel": "29 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-30T19:52:17.343Z"
     },
     {
       "id": "arte-133254-000-A-2026-12-22",
