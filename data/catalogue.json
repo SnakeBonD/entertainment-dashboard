@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "lastUpdated": "2026-12-31T12:20:16.820Z",
+  "lastUpdated": "2026-12-31T20:10:07.824Z",
   "items": [
     {
       "id": "arte-009345-000-A-2026-12-14",
@@ -144,7 +144,7 @@
       "addedDate": "2026-12-23",
       "availabilityStartDate": "2026-12-23T11:08:45Z",
       "expiryDate": "2027-01-22T22:59:00Z",
-      "verified": true,
+      "verified": false,
       "verifiedAt": "2026-12-24T19:12:43.639Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
@@ -152,7 +152,9 @@
       "description": "Avec Denis Podalydès, Pierre Arditi et Sabine Azéma, la célèbre enquête de Rouletabille revue par Bruno Podalydès.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/35h8MXVSsgeURKgHX7SUFj/768x432?type=TEXT",
       "durationLabel": "115 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE"
+      "selectionLabel": "Les programmes les plus vus sur ARTE",
+      "verificationNote": "not_in_current_selection",
+      "lastCheckedAt": "2026-12-31T20:10:07.824Z"
     },
     {
       "id": "arte-041958-000-A-2026-12-09",
@@ -996,17 +998,15 @@
       "addedDate": "2026-12-20",
       "availabilityStartDate": "2026-12-20T20:00:00Z",
       "expiryDate": "2027-01-19T20:03:00Z",
-      "verified": false,
-      "verifiedAt": "2026-12-22T19:36:35.362Z",
+      "verified": true,
+      "verifiedAt": "2026-12-31T20:10:07.824Z",
       "sourceUrl": "https://www.arte.tv/fr/videos/plus-vues/",
       "provider": "arte",
       "externalId": "132581-000-A",
       "description": "Avec une Keira Knightley incandescente, Joe Wright signe une éblouissante adaptation du chef-d’œuvre de Léon Tolstoï.",
       "imageUrl": "https://api-cdn.arte.tv/img/v2/image/u3VqFvdr5Ws6kNQ4PrcWDG/768x432?type=TEXT",
       "durationLabel": "121 min",
-      "selectionLabel": "Les programmes les plus vus sur ARTE",
-      "verificationNote": "not_in_current_selection",
-      "lastCheckedAt": "2026-12-29T20:25:13.443Z"
+      "selectionLabel": "Les programmes les plus vus sur ARTE"
     },
     {
       "id": "arte-133185-001-A-2026-12-22",
